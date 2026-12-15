@@ -1,12 +1,14 @@
 # Hi, I'm Aju 👋
 
-Senior Product Engineer from Tegucigalpa, Honduras. 7 years building web and mobile products end to end, from the data model to the UI.
+Senior Product Engineer & Fullstack Developer from Honduras. 7 years building web and mobile products end to end, from the data model to the UI.
 
 - 🛠️ I take features from idea to production: data model, backend, frontend and deploy
-- ⚖️ My biggest side project is [litis.app](https://litis.app), legal software for Honduran law firms: cases, documents with OCR, and an AI that answers with exact citations from Honduran law
+- ⚖️ I built [Litis](https://litis.app), a legal software for Honduran law firms: cases, documents with OCR, and an AI that answers with exact citations from Honduran law
 - 🤖 I build with **Claude Code** every day, and write MCP servers and agent tooling for fun
 - 💬 Ask me about **Rails, Next.js, AWS serverless or the WhatsApp Business Platform**
-- ♟️ Fun fact: I play on [chess.com as aajuria](https://www.chess.com/member/aajuria), stuck around 1200 blitz. Challenge me
+- 📄 Know about my experiences [Resume](https://drive.google.com/file/d/10DJuLJpGqnkhDo1YxKBNJOfK9b1ljGnc/view?usp=sharing)
+  
+- ♟️ Fun fact: I play on [chess.com](https://www.chess.com/member/aajuria) and music instruments
 
 ### Stack
 
@@ -23,4 +25,4 @@ Senior Product Engineer from Tegucigalpa, Honduras. 7 years building web and mob
 
 ### Reach me
 
-[LinkedIn](https://www.linkedin.com/in/ajuria) · [Resume](https://drive.google.com/file/d/10DJuLJpGqnkhDo1YxKBNJOfK9b1ljGnc/view?usp=sharing) · alejoajuria@gmail.com
+[LinkedIn](https://www.linkedin.com/in/ajuria) · alejoajuria@gmail.com
