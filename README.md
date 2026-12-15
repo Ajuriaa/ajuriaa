@@ -1,19 +1,26 @@
-<h1 align="center">Hi 👋, I'm Alejandro Ajuria</h1>
-<h3 align="center">A passionate fullstack developer from Honduras!</h3>
+# Hi, I'm Aju 👋
 
-- 🔭 I’m currently working on **Serverless App with React and Python**
+Senior Product Engineer from Tegucigalpa, Honduras. 7 years building web and mobile products end to end, from the data model to the UI.
 
-- 🌱 I’m currently learning **React**
+- 🛠️ I take features from idea to production: data model, backend, frontend and deploy
+- ⚖️ My biggest side project is [litis.app](https://litis.app), legal software for Honduran law firms: cases, documents with OCR, and an AI that answers with exact citations from Honduran law
+- 🤖 I build with **Claude Code** every day, and write MCP servers and agent tooling for fun
+- 💬 Ask me about **Rails, Next.js, AWS serverless or the WhatsApp Business Platform**
+- ♟️ Fun fact: I play on [chess.com as aajuria](https://www.chess.com/member/aajuria), stuck around 1200 blitz. Challenge me
 
-- 💬 Ask me about **Angular and Rails!**
+### Stack
 
-- 📫 How to reach me **alejoajuria@gmail.com**
+[![Stack](https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,rails,ruby,postgres,aws,docker,redis,tailwind,python)](https://skillicons.dev)
 
-- 📄 Know about my experiences **[Resume](https://drive.google.com/file/d/10DJuLJpGqnkhDo1YxKBNJOfK9b1ljGnc/view?usp=sharing)**
+### Things I've built for fun
 
-- ⚡ Fun fact  **I'm 1500 elo stucked in [Chess.com](https://www.chess.com/member/ajuria2402)**
+| Project | What it is |
+|---|---|
+| [browsers-mcp](https://github.com/Ajuriaa/browsers-mcp) | MCP server that lets AI agents drive a real browser |
+| [yopoker](https://github.com/Ajuriaa/yopoker) | Texas Hold'em for game night: the table on the TV, your cards on your phone |
+| [yopardi](https://github.com/Ajuriaa/yopardi) | Family Feud meets Jeopardy, played on the TV and hosted from your phone |
+| [agent-chat](https://github.com/Ajuriaa/agent-chat) | FastAPI + React app where two AI agents (programmer and supervisor) work together |
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://ionicframework.com" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/d/d1/Ionic_Logo.svg" alt="ionic" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://rubyonrails.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rails/rails-original-wordmark.svg" alt="rails" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://www.ruby-lang.org/en/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ruby/ruby-original.svg" alt="ruby" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+### Reach me
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=ajuriaa&theme=dark)](https://git.io/streak-stats)
+[LinkedIn](https://www.linkedin.com/in/ajuria) · [Resume](https://drive.google.com/file/d/10DJuLJpGqnkhDo1YxKBNJOfK9b1ljGnc/view?usp=sharing) · alejoajuria@gmail.com
