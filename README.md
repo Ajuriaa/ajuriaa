@@ -14,15 +14,6 @@ Senior Product Engineer & Fullstack Developer from Honduras. 7 years building we
 
 [![Stack](https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,rails,ruby,postgres,aws,docker,redis,tailwind,python)](https://skillicons.dev)
 
-### Things I've built for fun
-
-| Project | What it is |
-|---|---|
-| [browsers-mcp](https://github.com/Ajuriaa/browsers-mcp) | MCP server that lets AI agents drive a real browser |
-| [yopoker](https://github.com/Ajuriaa/yopoker) | Texas Hold'em for game night: the table on the TV, your cards on your phone |
-| [yopardi](https://github.com/Ajuriaa/yopardi) | Family Feud meets Jeopardy, played on the TV and hosted from your phone |
-| [agent-chat](https://github.com/Ajuriaa/agent-chat) | FastAPI + React app where two AI agents (programmer and supervisor) work together |
-
 ### Reach me
 
 [LinkedIn](https://www.linkedin.com/in/ajuria) · alejoajuria@gmail.com
